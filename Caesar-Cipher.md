@@ -1,6 +1,4 @@
-# The Caesar cipher
-
-## Encryption
+# Encryption
 
 Caesar cipher is probably the most classic way used to encrypt a message.
 
@@ -29,7 +27,7 @@ vhe enemy is coming
 
 If we repeat this process for all letters, we will get the fully encrypted message: `vjg gpgoa ku eqokpi`
 
-## Decryption
+# Decryption
 
 Of course, if we want to decrypt it at any time, we just do the reverse: count the same amount of offset, but in the opposite direction.
 
@@ -45,7 +43,7 @@ Repeating this for all letters gives us `the enemy is coming`
 
 ...which is the original message!
 
-##
+#
 
 There is a major issue with this message, however. It is too easy! our enemies could decode it easily by trying all possible offsets.
 
