@@ -1,0 +1,1 @@
+Feel free to browse the wiki using the index on your right-hand side.
